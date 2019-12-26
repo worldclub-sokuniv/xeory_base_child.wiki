@@ -12,12 +12,12 @@
 （参照URL: https://www.sejuku.net/blog/71436）
 
 
-要は、環境設定するために環境を一緒にしようか？的なやつ
+要は、環境設定するために環境を一緒にしよう的なやつ
 
 
 
 * クローンの生成方法
 ```
-git clone https://github.com/worldclub-sokuniv/xeory_base_child.wiki.git
-
+git clone https://github.com/worldclub-sokuniv/xeory_base_child/wiki/Git
+```
 
