@@ -1,2 +1,2 @@
-Welcome to the xeory_base_child wiki!
-hello
+# 始め方
+  * [git](https://github.com/worldclub-sokuniv/xeory_base_child/wiki/git-install)
