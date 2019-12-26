@@ -1,2 +1,2 @@
 # 始め方
-  * [git](https://github.com/worldclub-sokuniv/xeory_base_child/wiki/git)
+  * [git](https://github.com/worldclub-sokuniv/xeory_base_child/wiki/Git)
