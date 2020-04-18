@@ -1,8 +1,12 @@
 # 開発環境の構築
 ## 目次
-* 開発に必要なソフトウェアをインストールする
+* [開発に必要なソフトウェアをインストールする](https://github.com/worldclub-sokuniv/xeory_base_child/wiki/build-work-env#%E9%96%8B%E7%99%BA%E3%81%AB%E5%BF%85%E8%A6%81%E3%81%AA%E3%82%BD%E3%83%95%E3%83%88%E3%82%A6%E3%82%A7%E3%82%A2%E3%82%92%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E3%81%99%E3%82%8B)
+  * [Docker](https://github.com/worldclub-sokuniv/xeory_base_child/wiki/build-work-env#docker)
+  * [Git](https://github.com/worldclub-sokuniv/xeory_base_child/wiki/build-work-env#git)
+  * [エディタ](https://github.com/worldclub-sokuniv/xeory_base_child/wiki/build-work-env#%E3%82%A8%E3%83%87%E3%82%A3%E3%82%BF)
+* ローカルにコードをクローンする
 * WordPressの初期設定
-* コンテナを再起動しても変更が反映されているか確認する
+* 開発環境を立ち上げる・閉じる
 
 ## 開発に必要なソフトウェアをインストールする
 ### Docker
@@ -53,7 +57,7 @@
 
     ![path_confirm](imgs/docker/path_confirm.png)
 
-### git
+### Git
   * github アカウントを作る
 
     [こちら](https://qiita.com/okumurakengo/items/848f7177765cf25fcde0)を参考に作る。
@@ -81,3 +85,137 @@
 
 ### エディタ
   好きなものを使ってください。個人的には[vs code](https://code.visualstudio.com/)が使い安いです。
+
+## ローカルにコードをクローンする
+  * 開発用のフォルダを作る
+
+    ※今回の例では、ユーザーは直下に新たにgit_repoというフォルダをつくるが、Docker Toolboxを使っていなければどこに作っても大丈夫。
+    ※ユーザー名は自分の名前に書き換える。
+
+    コマンドラインを開き以下のコマンドを入力。
+    ```
+    mkdir C:\Users\ユーザー名\git_repo\xeory_base_child
+    cd C:\Users\ユーザー名\git_repo\xeory_base_child
+    git clone https://github.com/worldclub-sokuniv/xeory_base_child.git
+    git checkout -b dev
+    ```
+
+  * エディタでフォルダを開き確認する
+
+## プログラムの起動
+  * 上で作った開発用のディレクトリでDockerを起動。
+
+    ※初回は時間がかかる。
+    ```
+    docker-compose up
+    ```
+
+  * 権限を与える
+
+    別のコマンドプロンプトを開いて実行中のコンテナの中に入る
+
+    ``` 
+    docker exec -it ssa bash
+    ```
+
+    以下のコマンドで権限を与える
+
+    ```
+    chown -R www-data:www-data wp-content
+    ```
+
+    ctr+Dで終了
+
+## WordPressの初期設定
+  * #### 本番環境でアカウントを作ってもらう
+
+    あとで使います。
+
+  * ブラウザで開く
+    * Docker Toolbox
+    
+      http://192.168.99.100:8080
+
+    * Others
+
+      http://localhost:8080/
+
+      or
+
+      http://127.0.0.1:8080/
+
+  * アカウント作成
+
+    こんな感じの画面が表示されるはず。
+
+    ![init](./imgs/wordpress/init.png)
+
+    ここの初期設定は適当でいいですが、ログイン情報だけは覚えておく。こんな感じで入力。
+    
+    ※メールアドレスも適当に入力する
+
+    ![init_filled](./imgs/wordpress/init_filled.png)
+
+    successの表示があればOK
+
+    ![init_success](./imgs/wordpress/init_success.png)
+
+    適当に作ったアカウントでログインする。こんな感じの画面になればOK
+
+    ![init_admin_disp](./imgs/wordpress/init_admin_disp.png)
+
+  * プラグインの有効化
+
+    plugins → installed pluginsをクリック
+
+    ![init_admin_plugin](./imgs/wordpress/init_admin_plugin.png)
+
+    プラグインを全て選択し、ドロップダウンメニューをactivateにしてapplyをクリックする
+
+    ![plugin_activate](./imgs/wordpress/plugin_activate.png)
+
+    こんな感じになっていればOK
+
+    ![plugin_activated](./imgs/wordpress/plugin_activated.png)
+
+
+  * 本番環境のデータを取得
+
+    [ここ](https://worldclub-soka.com/wp-admin/admin.php?page=ai1wm_export)からインストール
+
+    オプションを選択
+
+    ![export_option](./imgs/wordpress/export_option.png)
+
+    エクスポート先 → ファイル をクリックしダウンロード
+
+    ![export_file](./imgs/wordpress/export_file.png)
+
+
+    開発側の管理者画面に戻る(http://192.168.99.100:8080 etc...)
+
+    All-in-One WP Migration → import をクリック
+
+    エクスポートしたファイルをインポートする
+
+    ![upload_migrate](./imgs/wordpress/upload_migrate.png)
+
+    proceedをクリック
+
+    ![proceed_migrate](./imgs/wordpress/proceed_migrate.png)
+
+    ブラウザをリロードし[ここ]()で作ったアカウントでログインする
+
+    お疲れ様でした！一通りのセットアップは終了です！
+
+## 開発環境を立ち上げる・閉じる
+
+  * 立ち上げ
+    ```
+    docker-compose up
+    ```
+  
+  * 立ち上げ
+    ```
+    docker-compose stop
+    ```
