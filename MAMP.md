@@ -9,7 +9,7 @@
   （MAMPに関しては[こちら](https://bazubu.com/how-to-insall-wp-in-mamp-23798.html)を参考に設定する）
 
 ## MAMPをインストールする
-* まずMAMPの[公式サイト](https://www.mamp.info/en/mac/)にアクセスしMAMP（Proは有料）をダウンロードする
+* まずMAMPの[公式サイト](https://www.mamp.info/en/mac/)にアクセスしMAMPをダウンロードする
 
 * 手順に従いPCにインストールする
 
