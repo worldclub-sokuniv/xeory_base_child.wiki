@@ -1,14 +1,15 @@
 # macでMAMPを起動し、WPのローカル環境を構築
 ## 目次
-* [MAMPをインストールする]
-* [MAMPの初期設定を行う]
-* [データベースの作成]
-* [WordPressの初期設定]
-* [ローカルにコードをクローンする]
+* [MAMPをインストールする](https://github.com/worldclub-sokuniv/xeory_base_child/wiki/MAMP#mamp%E3%82%92%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB%E3%81%99%E3%82%8B)
+* [MAMPの初期設定を行う](https://github.com/worldclub-sokuniv/xeory_base_child/wiki/MAMP#mamp%E3%81%AE%E5%88%9D%E6%9C%9F%E8%A8%AD%E5%AE%9A%E3%82%92%E8%A1%8C%E3%81%86)
+* [データベースの作成](https://github.com/worldclub-sokuniv/xeory_base_child/wiki/MAMP#%E3%83%87%E3%83%BC%E3%82%BF%E3%83%99%E3%83%BC%E3%82%B9%E3%81%AE%E4%BD%9C%E6%88%90)
+* [WordPressの初期設定](https://github.com/worldclub-sokuniv/xeory_base_child/wiki/MAMP#wordpress%E3%81%AE%E5%88%9D%E6%9C%9F%E8%A8%AD%E5%AE%9A)
+* [ローカルにコードをクローンする](https://github.com/worldclub-sokuniv/xeory_base_child/wiki/MAMP#%E3%83%AD%E3%83%BC%E3%82%AB%E3%83%AB%E3%81%AB%E3%82%B3%E3%83%BC%E3%83%89%E3%82%92%E3%82%AF%E3%83%AD%E3%83%BC%E3%83%B3%E3%81%99%E3%82%8B)
+
   （MAMPに関しては[こちら](https://bazubu.com/how-to-insall-wp-in-mamp-23798.html)を参考に設定する）
 
 ## MAMPをインストールする
-* まずMAMPの[公式サイト](https://www.mamp.info/en/mac/）にアクセスしMAMP（Proは有料）をダウンロードする
+* まずMAMPの[公式サイト](https://www.mamp.info/en/mac/)にアクセスしMAMP（Proは有料）をダウンロードする
 
 * 手順に従いPCにインストールする
 
@@ -18,7 +19,7 @@
 * 画面上部のツールバーより設定画面を開く
 
   * Generalの上部二つにチェックを入れる
-  ![mamp_general](./imgs/mamp/mamp_general,png)
+  ![mamp_general](./imgs/mamp/mamp_general.png)
 
   * Web Serverのデータの保存場所を確認する
   ![mamp_web_server](./imgs/mamp/mamp_web_server.png)
@@ -31,7 +32,7 @@
 * MySQL内の「phpMyAdmin」をクリック
 ![phpMyAdmin](./imgs/mamp/phpMyAdmin.png)
 
-* データベースの管理画面が表示され流ので、画面左上部の「Databases」をクリック
+* データベースの管理画面が表示されるので、画面左上部の「Databases」をクリック
 
 * 写真のように入力し、「Create」をクリック
 ![database](./imgs/mamp/database.png)
@@ -39,7 +40,7 @@
   これでデータベースが作成される。
 
 ## WordPressの初期設定
-* [WordPressの公式サイト]（https://ja.wordpress.org/）にアクセス
+* [WordPressの公式サイト](https://ja.wordpress.org/)にアクセス
 
 * ダウンロードしファイルを解凍する
 
@@ -66,7 +67,7 @@
 
   * ユーザー名とパスワードを入れ、ログインをする
 
-* ここからはxeory_base_childのWikiの[開発環境の構築]（https://github.com/worldclub-sokuniv/xeory_base_child/wiki/build-work-env）を参考にしながら、本番環境のデータを取得しローカル環境にインポートする
+* ここからはxeory_base_childのWikiの[開発環境の構築](https://github.com/worldclub-sokuniv/xeory_base_child/wiki/build-work-env)を参考にしながら、本番環境のデータを取得しローカル環境にインポートする
   唯一違う点として、「オプションを選択」時に「テーマ」と「プラグイン」も同時にエクスポートする必要がある
 
 ## ローカルにコードをクローンする
