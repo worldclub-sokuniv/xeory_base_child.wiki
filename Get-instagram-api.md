@@ -1,4 +1,4 @@
-# Instagrm Graph APIを使い任意のハッシュタグの最新投稿を表示させる
+# Instagram Graph APIを使い任意のハッシュタグの最新投稿を表示させる
 ## 目次
 * [FacebookとInstagramを接続し、アクセストークンとビジネスアカウントIDを取得する](https://github.com/worldclub-sokuniv/xeory_base_child/wiki/get-instagram-api#facebook%E3%81%A8instagram%E3%82%92%E6%8E%A5%E7%B6%9A%E3%81%97%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%83%88%E3%83%BC%E3%82%AF%E3%83%B3%E3%81%A8%E3%83%93%E3%82%B8%E3%83%8D%E3%82%B9%E3%82%A2%E3%82%AB%E3%82%A6%E3%83%B3%E3%83%88id%E3%82%92%E5%8F%96%E5%BE%97%E3%81%99%E3%82%8B)
 * [獲得したJSONデータをローカルのブラウザで表示させる](https://github.com/worldclub-sokuniv/xeory_base_child/wiki/get-instagram-api#%E7%8D%B2%E5%BE%97%E3%81%97%E3%81%9Fjson%E3%83%87%E3%83%BC%E3%82%BF%E3%82%92%E3%83%AD%E3%83%BC%E3%82%AB%E3%83%AB%E3%81%AE%E3%83%96%E3%83%A9%E3%82%A6%E3%82%B6%E3%81%A7%E8%A1%A8%E7%A4%BA%E3%81%95%E3%81%9B%E3%82%8B)
